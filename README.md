@@ -48,12 +48,12 @@ Total: **4,942** lines of code across **47** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 20 | 0 | 0 | 0 | 20 |
-| last60d | 2026-09-29 | 0 | 42 | 0 | 0 | 0 | 42 |
-| 90d | 2026-08-30 | 0 | 61 | 0 | 0 | 0 | 62 |
-| last180d | 2026-06-01 | 0 | 79 | 0 | 0 | 0 | 80 |
-| 360d | 2025-12-03 | 1 | 166 | 0 | 0 | 0 | 177 |
-| last720d | 2024-12-08 | 8 | 372 | 0 | 1 | 0 | 464 |
+| 30d | 2026-10-30 | 0 | 20 | 0 | 0 | 0 | 17 |
+| last60d | 2026-09-30 | 0 | 42 | 0 | 0 | 0 | 39 |
+| 90d | 2026-08-31 | 0 | 61 | 0 | 0 | 0 | 59 |
+| last180d | 2026-06-02 | 0 | 79 | 0 | 0 | 0 | 80 |
+| 360d | 2025-12-04 | 1 | 166 | 0 | 0 | 0 | 175 |
+| last720d | 2024-12-09 | 8 | 367 | 0 | 1 | 0 | 464 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for hf lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:51:29Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:36:40Z._

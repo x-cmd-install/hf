@@ -14,13 +14,13 @@ x install hf
 
 ## Code insight
 
-Total: **4,942** lines of code across **47** files in the top 5 languages.
+Total: **4,944** lines of code across **47** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 2,108 | 64 | 315 | 18 |
 | Json | 2,063 | 0 | 0 | 2 |
-| AsciiDoc | 573 | 67 | 342 | 21 |
+| AsciiDoc | 575 | 67 | 344 | 21 |
 | Toml | 73 | 9 | 12 | 3 |
 | Yaml | 68 | 9 | 12 | 3 |
 
@@ -42,18 +42,18 @@ Total: **4,942** lines of code across **47** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 598 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 855
+- **Releases**: 18 · **Merged PRs**: 603 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 860
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 42 | 0 | 0 | 1 | 40 |
-| last60d | 2026-10-01 | 0 | 62 | 0 | 0 | 1 | 62 |
-| 90d | 2026-09-01 | 0 | 83 | 0 | 0 | 1 | 82 |
-| last180d | 2026-06-03 | 0 | 101 | 0 | 0 | 1 | 103 |
-| 360d | 2025-12-05 | 1 | 188 | 0 | 0 | 1 | 198 |
-| last720d | 2024-12-10 | 8 | 389 | 0 | 1 | 1 | 482 |
+| 30d | 2026-11-01 | 0 | 47 | 0 | 0 | 1 | 45 |
+| last60d | 2026-10-02 | 0 | 66 | 0 | 0 | 1 | 67 |
+| 90d | 2026-09-02 | 0 | 88 | 0 | 0 | 1 | 87 |
+| last180d | 2026-06-04 | 0 | 100 | 0 | 0 | 1 | 108 |
+| 360d | 2025-12-06 | 1 | 193 | 0 | 0 | 1 | 203 |
+| last720d | 2024-12-11 | 8 | 394 | 0 | 1 | 1 | 487 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for hf lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:18:35Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:54:50Z._

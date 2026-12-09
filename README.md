@@ -14,11 +14,11 @@ x install hf
 
 ## Code insight
 
-Total: **4,944** lines of code across **47** files in the top 5 languages.
+Total: **4,950** lines of code across **47** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,108 | 64 | 315 | 18 |
+| Rust | 2,114 | 64 | 315 | 18 |
 | Json | 2,063 | 0 | 0 | 2 |
 | AsciiDoc | 575 | 67 | 344 | 21 |
 | Toml | 73 | 9 | 12 | 3 |
@@ -33,7 +33,7 @@ Total: **4,944** lines of code across **47** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.0` (2026-01-27)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 18
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **4,944** lines of code across **47** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 605 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 864
+- **Releases**: 18 · **Merged PRs**: 606 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 865
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 46 | 0 | 0 | 1 | 43 |
-| last60d | 2026-10-09 | 0 | 65 | 0 | 0 | 1 | 66 |
-| 90d | 2026-09-09 | 0 | 88 | 0 | 0 | 1 | 83 |
-| last180d | 2026-06-11 | 0 | 102 | 0 | 0 | 1 | 110 |
-| 360d | 2025-12-13 | 1 | 193 | 0 | 0 | 1 | 194 |
-| last720d | 2024-12-18 | 8 | 394 | 0 | 1 | 1 | 489 |
+| 30d | 2026-11-09 | 0 | 47 | 0 | 0 | 1 | 44 |
+| last60d | 2026-10-10 | 0 | 66 | 0 | 0 | 1 | 67 |
+| 90d | 2026-09-10 | 0 | 83 | 0 | 0 | 1 | 84 |
+| last180d | 2026-06-12 | 0 | 103 | 0 | 0 | 1 | 111 |
+| 360d | 2025-12-14 | 1 | 194 | 0 | 0 | 1 | 195 |
+| last720d | 2024-12-19 | 8 | 395 | 0 | 1 | 1 | 490 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for hf lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:42:44Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:28:05Z._

@@ -33,7 +33,7 @@ Total: **4,950** lines of code across **47** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.0` (2026-01-27)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-22
 - **Assets in release**: 18
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **4,950** lines of code across **47** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 617 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 879
+- **Releases**: 18 · **Merged PRs**: 627 · **Open PRs**: 0 · **Closed issues**: 1 · **Open issues**: 1 · **Commits**: 889
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 51 | 0 | 0 | 1 | 44 |
-| last60d | 2026-10-22 | 0 | 65 | 0 | 0 | 1 | 67 |
-| 90d | 2026-09-22 | 0 | 91 | 0 | 0 | 1 | 87 |
-| last180d | 2026-06-24 | 0 | 114 | 0 | 0 | 1 | 123 |
-| 360d | 2025-12-26 | 1 | 198 | 0 | 0 | 1 | 204 |
-| last720d | 2024-12-31 | 8 | 398 | 0 | 1 | 1 | 494 |
+| 30d | 2026-11-22 | 0 | 61 | 0 | 0 | 1 | 54 |
+| last60d | 2026-10-23 | 0 | 75 | 0 | 0 | 1 | 77 |
+| 90d | 2026-09-23 | 0 | 101 | 0 | 0 | 1 | 97 |
+| last180d | 2026-06-25 | 0 | 124 | 0 | 0 | 1 | 133 |
+| 360d | 2025-12-27 | 1 | 208 | 0 | 0 | 1 | 214 |
+| last720d | 2025-01-01 | 8 | 408 | 0 | 1 | 1 | 504 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for hf lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:05:25Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:52Z._
